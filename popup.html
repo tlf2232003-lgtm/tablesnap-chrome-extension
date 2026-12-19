@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TableSnap</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="hdr">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="TableSnap" width="22" height="22" />
+        <div>
+          <h1>TableSnap</h1>
+          <p class="sub">100% Offline Table → CSV / Excel / JSON</p>
+        </div>
+      </div>
+      <button id="rescanBtn" class="btn-ghost" title="Rescan page">Rescan</button>
+    </header>
+
+    <section class="controls">
+      <label class="toggle">
+        <input type="checkbox" id="normNums" checked />
+        <span>Clean currency &amp; commas (e.g. $1,250.00 → 1250.00)</span>
+      </label>
+    </section>
+
+    <main id="status" class="status">Scanning tables on this page…</main>
+    <ul id="tableList" class="list"></ul>
+
+    <footer class="ftr">
+      <span>Need batch PDF invoices/receipts → Excel + audit?</span>
+      <a href="https://soldevtools.sell.app" target="_blank" rel="noopener noreferrer">Pro Toolkit ($19) →</a>
+    </footer>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
