@@ -21,3 +21,10 @@ node tests/test_lib.mjs
 
 ## Need Batch Local PDF Invoices / Receipts → Multi-Sheet Excel?
 Check out our offline **Pro Automation Toolkits** (PayPal / Card / Crypto): [https://soldevtools.sell.app](https://soldevtools.sell.app)
+
+## More Free Offline Tools
+
+- Free browser calculators: https://tlf2232003-lgtm.github.io/dev-finance-tools/
+- pdf-invoice-csv-lite (PyPI): https://pypi.org/project/pdf-invoice-csv-lite/ — offline PDF invoices/receipts to CSV
+- Open-source MIT repos: https://github.com/tlf2232003-lgtm/pdf-invoice-csv-lite · https://github.com/tlf2232003-lgtm/llm-cost-auditor-lite · https://github.com/tlf2232003-lgtm/sol-fee-inspector · https://github.com/tlf2232003-lgtm/tablesnap-chrome-extension
+- Pro automation toolkits: https://soldevtools.sell.app
